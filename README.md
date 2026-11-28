@@ -15,6 +15,15 @@ Website: [jaapharmsma.nl](https://jaapharmsma.nl)
 - **[PolitiekCorrect](https://github.com/jgharmsma/politiek-correct):** a system of AI agents that gathers sources, runs the numbers on Dutch government policy and publishes the results with open methodology. The AI analyses, the reader decides. [Live site](https://politiekcorrect.com).
 - **[jaapharmsma.nl](https://github.com/jgharmsma/jaapharmsma-nl):** the source of my personal site, with notes on building and running teams of AI agents.
 
+## Writing & Publications
+
+I write about the practical application of artificial
+intelligence, multi-agent systems, AI governance,
+software engineering and digital transformation.
+
+- [Personal website & articles](https://jaapharmsma.nl/writing/)
+- [Medium](https://medium.com/@jaap.harmsma)
+
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/jaapharmsma/
