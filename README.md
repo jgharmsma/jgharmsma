@@ -24,10 +24,14 @@ software engineering and digital transformation.
 - [Personal website & articles](https://jaapharmsma.nl/writing/)
 - [Medium](https://medium.com/@jaap.harmsma)
 
-## Contact
+## Professional Profiles & Contact
 
-- LinkedIn: https://www.linkedin.com/in/jaapharmsma/
-- X: https://x.com/Jaap_NL_
-- Co-founder of [Climate Cooperative](http://www.climate-cooperative.com)
+- [Personal website](https://jaapharmsma.nl)
+- [LinkedIn](https://www.linkedin.com/in/jaapharmsma/)
+- [Crunchbase](https://www.crunchbase.com/person/jaap-harmsma)
+- [Product Hunt](https://www.producthunt.com/@jaapharmsma)
+- [Medium](https://medium.com/@jaap.harmsma)
+- [X](https://x.com/Jaap_NL_)
+- Co-founder of [Climate Cooperative](https://www.climate-cooperative.com/)
 
 Based in Goingarijp, the Netherlands.
